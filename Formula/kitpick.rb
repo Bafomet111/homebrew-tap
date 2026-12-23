@@ -1,27 +1,27 @@
 class Kitpick < Formula
   desc "Find, install, and remove command-line tools"
   homepage "https://github.com/Bafomet111/kitpick"
-  version "1.2.1"
+  version "1.2.2"
 
   on_macos do
     on_arm do
       url "https://github.com/Bafomet111/kitpick/releases/download/v#{version}/kitpick-darwin-arm64.tar.gz"
-      sha256 "07d4043cd18fa2bbfeebb8c5518af7ff3349631df6895f594eaf835de0e13b55"
+      sha256 "cc7384098dda5daea5769e55bedc63193764fe05c808f910c2989873cf5b0400"
     end
     on_intel do
       url "https://github.com/Bafomet111/kitpick/releases/download/v#{version}/kitpick-darwin-amd64.tar.gz"
-      sha256 "7a0be5f2fc34837933b6cb8d0d8b7d49351cd9f5a86be232489a98c49846d08a"
+      sha256 "c9af9094c1301da47b1087caf05dd9e086d8cd788d418230c76fa7a8d03fd369"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Bafomet111/kitpick/releases/download/v#{version}/kitpick-linux-arm64.tar.gz"
-      sha256 "7c673400861acd25993e8c46a1ffda4dc522cacc31d2a149cbeea7c025a3fe7e"
+      sha256 "e6f10a786c171573305f12cee73cb2b8e6fe0615d184cbcb7e30b86e29668f33"
     end
     on_intel do
       url "https://github.com/Bafomet111/kitpick/releases/download/v#{version}/kitpick-linux-amd64.tar.gz"
-      sha256 "d211dbe1240d061104b292e3b98cc18f7bd4ac1d04714e335877ffd293366d8d"
+      sha256 "5eccb5db5a927f9983c328b2aee6a7fe3f07d3f873058840178d09ae2f69ed59"
     end
   end
 
